@@ -1,0 +1,67 @@
+====================
+Splunk Software
+====================
+
+*) Definition:Splunk is a **platform for searching, monitoring, and analyzing machine-generated 
+data (logs, metrics, events) in real time**.  
+It collects data from **applications, servers, network devices, sensors, 
+cloud services**, etc., and makes it **searchable, visual, and actionable**.
+
+*) Why it's important:
+- Modern apps generate tons of logs → need centralized analysis  
+- Helps in **troubleshooting, monitoring, and security**  
+- Supports **real-time alerting and dashboards**
+
+====================
+Core Components
+====================
+
+1) Splunk Forwarder
+-------------------
+*) Installed on servers/devices  
+*) Sends logs/data to Splunk Indexer  
+
+Why: Lightweight agent, ensures real-time log collection
+
+2) Splunk Indexer
+-----------------
+*) Stores, indexes, and processes incoming data  
+
+Why: Makes logs searchable and fast to query
+
+3) Splunk Search Head
+---------------------
+*) Provides interface for searching, visualizing, and reporting  
+
+Why: Allows analysts/devs to create dashboards and alerts
+
+4) Splunk Apps & Add-ons
+------------------------
+*) Pre-built integrations for AWS, Kubernetes, databases, network devices  
+
+Why: Speeds up setup for monitoring specific systems
+
+====================
+Key Features
+====================
+
+*) Real-time monitoring & alerting  
+*) Powerful search processing language (SPL)  
+*) Dashboards & visualizations  
+*) Machine learning for anomaly detection  
+*) Security & compliance reporting  
+
+====================
+Use Cases
+====================
+
+*) Application Monitoring  
+*) Security Information and Event Management (SIEM)  
+*) DevOps & Infrastructure Monitoring  
+*) Business Analytics  
+
+====================
+Interview One-Liners
+====================
+
+> “Splunk is a real-time log and machine data analysis platform used for monitoring, troubleshooting, security, and insights. It collects logs via forwarders, indexes them, and provides a search interface for visualization and alerts.”
